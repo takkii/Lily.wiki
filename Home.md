@@ -1,1 +1,1 @@
-Welcome to the Lily wiki!
+Welcome to the Lily [wiki](https://github.com/takkii/Lily/wiki/manual)!
